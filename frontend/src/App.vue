@@ -7,7 +7,7 @@ import { RouterLink, RouterView } from 'vue-router'
   <div class="layout">
     <header>
       <h1>Logo Website</h1>
-      <nav>
+      <nav style="display: contents">
         
         <RouterLink to="/projects">Projects</RouterLink>
         <RouterLink to="/editer">Edit</RouterLink>
