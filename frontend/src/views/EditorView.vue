@@ -1,5 +1,5 @@
 <script setup>
-    import Editor from '../components/Editer.vue';
+    import  Editor from '../components/Editor.vue';
 </script>
 
 <template>

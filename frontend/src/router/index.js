@@ -1,6 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 
+
+
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
@@ -15,10 +17,15 @@ const router = createRouter({
       component: () => import('../views/ProjectListView.vue')
     },
     {
-      path: '/editer',
-      name: 'editer',
-      component: () => import('../views/EditerView.vue')
+      path: '/editor',
+      name: 'editeor',
+      component: () => import('../views/EditorView.vue')
     },
+    {
+      path: '/test',
+      name: 'test',
+      component: () => import('../views/TestView.vue')
+    }
   ],
 })
 

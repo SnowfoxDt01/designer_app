@@ -8,9 +8,10 @@ import { RouterLink, RouterView } from 'vue-router'
     <header>
       <h1>Logo Website</h1>
       <nav style="display: contents">
-        
+        <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/projects">Projects</RouterLink>
-        <RouterLink to="/editer">Edit</RouterLink>
+        <RouterLink to="/editor">Edit</RouterLink>
+        <RouterLink to="/test">Test</RouterLink>
       </nav>
     </header>
 
@@ -55,14 +56,14 @@ main {
 }
 
 footer {
-  flex: 0 0 auto;
+  flex-shrink: 0;
   width: 100%;
   background: #f8f8f8;
   text-align: center;
   padding: 1rem 0;
-  position: sticky;
-  bottom: 0;
+  margin-top: auto; /* đẩy footer xuống cuối */
 }
+
 
 nav {
   width: 100%;
